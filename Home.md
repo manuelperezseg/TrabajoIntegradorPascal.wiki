@@ -1,5 +1,6 @@
 ## Diagrama de Despliegue
-`flowchart TB
+```mermaid
+flowchart TB
     subgraph Nodo1["Dispositivo del usuario"]
         Browser["Navegador (Angular SPA)"]
     end
@@ -20,3 +21,4 @@
     App -->|SQL| SQL
     App -->|HTTPS| OFF`
 
+```
