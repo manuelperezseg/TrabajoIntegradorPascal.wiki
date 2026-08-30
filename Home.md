@@ -1,5 +1,5 @@
 ## Diagrama de Despliegue
-flowchart TB
+`flowchart TB
     subgraph Nodo1["Dispositivo del usuario"]
         Browser["Navegador (Angular SPA)"]
     end
@@ -18,5 +18,5 @@ flowchart TB
 
     Browser -->|HTTPS| App
     App -->|SQL| SQL
-    App -->|HTTPS| OFF
+    App -->|HTTPS| OFF`
 
