@@ -20,5 +20,4 @@ flowchart TB
     Browser -->|HTTPS| App
     App -->|SQL| SQL
     App -->|HTTPS| OFF`
-
 ```
